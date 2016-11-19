@@ -1,7 +1,3 @@
-
-^^^^^^^^^^^^^^^^^^^
-DONE
-
 # Prerequisites
 * At least one running instance of Debian jessie
 * An installed text editor on that instance
