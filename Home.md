@@ -22,4 +22,18 @@ Currently the ansible/jenkins deploy process is dependent on:
 * Currently [Aptly](https://www.aptly.info/) (used to make the debs available for distribution) is configured for using Debian jessie
 
 # How do I set this up?
+[Setting up Aquatic Services](https://github.com/brett-smythe/ansible_configs/wiki/Setting-up-the-Aquatic-Services)
+
 # What needs to be worked on/still needs to be done?
+There are a number of areas where areas to improve are readily available including:
+* Better security
+    * Currently for the deploy/configuration of hosts root is used when a user with selected privileges would likely be a better choice
+    * API requests and responses for eleanor are currently in cleartext which depending on larger security configurations may be a target for changes
+    * API requests for eleanor are also done without authentication and as above depending on how security is approached may need to be changed
+    * Postgres connections are currently more permissive for ease of setup allowing hosts on the same network prefix to connect when allowing only specific address to connect would likely be preferred
+    * Group and user permissions could likely also be tightened for services on hosts
+* Better test coverage
+    * Currently all services have a set of tests that are run as part of the deployment process however not all projects have complete coverage
+* Instructions/procedure/infrastructure for a development environment
+    * Currently the development environment for parts of steve_zissou is dependent on having access to a running eleanor service (for graphing specificially)
+    * Clear instructions are needed for each service's interaction with others and how that impacts doing development work
