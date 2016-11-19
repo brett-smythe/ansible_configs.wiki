@@ -37,3 +37,6 @@ There are a number of areas where areas to improve are readily available includi
 * Instructions/procedure/infrastructure for a development environment
     * Currently the development environment for parts of steve_zissou is dependent on having access to a running eleanor service (for graphing specificially)
     * Clear instructions are needed for each service's interaction with others and how that impacts doing development work
+* Greater service status visibility
+    * Currently only interns_twitter is sending any data to graphite, additional configs should be added to diamond_configs to remedy this
+    * Were this to be used in any sort of production like environment some alerting would need to be added based on service status
