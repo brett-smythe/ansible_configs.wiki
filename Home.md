@@ -40,3 +40,7 @@ There are a number of areas where areas to improve are readily available includi
 * Greater service status visibility
     * Currently only interns_twitter is sending any data to graphite, additional configs should be added to diamond_configs to remedy this
     * Were this to be used in any sort of production like environment some alerting would need to be added based on service status
+* Forward looking production changes
+    * Database migration strategy [alembic](http://alembic.zzzcomputing.com/en/latest/) looks like a good candidate
+    * Ability to roll back versioned changes to services
+        * This should be relatively easy to setup as using `apt` for installation of services was chosen for this reason
