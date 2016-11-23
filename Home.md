@@ -1,6 +1,9 @@
 # What is this?
 This Aquatic services are a set of services that work in tandem to: collect data from text sources, store the collected text data, provide API access to the collected data, and display information about the collected data.
 
+Here's a gif example of the end result:
+
+
 ## What are the related repos and what do they do?
 * **[eleanor](https://github.com/brett-smythe/eleanor)**: REST API layer over the database containing collected text data. Handles adding and retrieving texts.
 
