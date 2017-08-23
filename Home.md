@@ -1,7 +1,7 @@
 # What is this?
 This Aquatic services are a set of services that work in tandem to: collect data from text sources, store the collected text data, provide API access to the collected data, and display information about the collected data.
 
-Here's a gif example of the end result:
+A gif example of the end result:
 ![zissou demo](http://i.imgur.com/ep8lKSx.gif)
 
 ## What are the related repos and what do they do?
